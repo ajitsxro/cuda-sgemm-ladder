@@ -1,0 +1,6 @@
+sgemm
+*.o
+*.ncu-rep
+*.nsys-rep
+
+.DS_Store
